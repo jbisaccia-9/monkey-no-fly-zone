@@ -1,0 +1,25 @@
+# Runs the game's tests on every pull request and every change to main.
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# The job only needs to read the code.
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      # npm ci installs the exact versions in package-lock.json
+      - run: npm ci
+      # Unit and release tests, then the check of the built game files
+      - run: npm test
