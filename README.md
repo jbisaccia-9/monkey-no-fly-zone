@@ -1,5 +1,7 @@
 # Monkey See, Monkey Pew
 
+[![ci](https://github.com/jbisaccia-9/monkey-no-fly-zone/actions/workflows/ci.yml/badge.svg)](https://github.com/jbisaccia-9/monkey-no-fly-zone/actions/workflows/ci.yml)
+
 A modern browser 3D survival game starring a mechanically winged monkey flying through hostile military airspace. The game uses Three.js for a cinematic chase camera, streamed procedural cities, formation-based fighter encounters, homing missiles, per-sortie loadouts, field upgrades, pooled visual effects, and responsive desktop and touch controls.
 
 ## Play
